@@ -15,3 +15,5 @@ Students waste part of their break time lining up in the school canteen, and foo
 
 ## Team 
 Justine Benedict Mendoza
+Jon Chris P. Obra   
+Karl Howard R. Cascayo
