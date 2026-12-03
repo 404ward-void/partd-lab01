@@ -12,3 +12,6 @@ Students waste part of their break time lining up in the school canteen, and foo
 1. **Online pre-ordering:** Users browse the daily menu and order before break time.
 2. **Pickup time slots and order status:** Users choose a pickup time and see when the order is being prepared or ready.
 3. **Staff dashboard:** Canteen staff see all incoming orders, mark them as ready, and update menu items that are sold out.
+
+## Team 
+Justine Benedict Mendoza
